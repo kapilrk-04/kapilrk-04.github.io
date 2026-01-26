@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kapil Rajesh Kavitha | Master's Student Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <div class="logo">KRK</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#interests">Interests</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="cta" href="#contact">Connect</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-text">
+          <p class="eyebrow">Master's Student • NLP & Machine Translation</p>
+          <h1>Kapil Rajesh Kavitha</h1>
+          <p class="lead">
+            I'm a master's student focused on multilingual NLP, code-mixed machine translation, and
+            reliable evaluation for large language models. My work spans research prototypes and
+            practical ML systems, with a passion for human-centered language technology.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#projects">View Projects</a>
+            <a class="secondary" href="#publications">See Publications</a>
+          </div>
+          <div class="hero-meta">
+            <span>Hyderabad, India</span>
+            <span>rkkapil2004@gmail.com</span>
+            <span>linkedin.com/in/kapil-rajesh-kavitha</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/profile-placeholder.svg" alt="Placeholder profile" />
+          <div>
+            <h2>About Me</h2>
+            <p>
+              I currently collaborate with the Machine Translation & NLP Lab at IIIT-Hyderabad,
+              exploring encoder-decoder models and Indic LLMs for code-mixed settings. I enjoy
+              building applied ML systems that turn research ideas into tangible tools.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="highlights">
+        <h2>Highlights</h2>
+        <div class="grid three">
+          <div class="card">
+            <h3>Research Focus</h3>
+            <p>Code-mixed MT, evaluation frameworks, LoRA-based adaptation, and multilingual RAG.</p>
+          </div>
+          <div class="card">
+            <h3>Industry Experience</h3>
+            <p>Data science internships using LLMs, YOLO, AWS Textract, and structured data tooling.</p>
+          </div>
+          <div class="card">
+            <h3>Teaching</h3>
+            <p>TA for Advanced NLP, Intro to Software Systems, and Digital Systems courses.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="interests">
+        <div class="section-heading">
+          <h2>Interests &amp; Currently Reading</h2>
+          <p>Topics that keep me curious outside of coursework and lab work.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Research Interests</h3>
+            <ul>
+              <li>Multilingual and code-mixed MT</li>
+              <li>Evaluation for LLM safety &amp; robustness</li>
+              <li>Retrieval-augmented generation for sports analytics</li>
+              <li>Human-centered AI and low-resource NLP</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Currently Reading</h3>
+            <ul>
+              <li><span>"The Alignment Problem"</span> by Brian Christian</li>
+              <li><span>"Designing Machine Learning Systems"</span> by Chip Huyen</li>
+              <li>Recent ACL 2024 papers on code-mixed modeling</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="publications">
+        <div class="section-heading">
+          <h2>Publications</h2>
+          <p>Selected publications and manuscripts in progress.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div>
+              <h3>Indic LLMs for English-Hindi Code-Mixing</h3>
+              <p class="meta">Under review • 2024</p>
+            </div>
+            <p>
+              A multiway translation study combining zero-shot evaluation and LoRA-based adaptation
+              for code-mixed Hindi-English MT.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div>
+              <h3>Quality Control for Code-Mixed MT</h3>
+              <p class="meta">Preprint • 2023</p>
+            </div>
+            <p>
+              Evaluation framework and finetuning scripts for encoder-decoder models across
+              code-mixed datasets.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <h2>Projects</h2>
+          <p>Hands-on systems I’ve built to explore ML, NLP, and data engineering.</p>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>FootballRAG</h3>
+            <p class="meta">Python • RAG • LangChain • Streamlit</p>
+            <p>
+              Retrieval-augmented generation app that summarizes match data from top European
+              leagues using FAISS vector search and reranking.
+            </p>
+            <a href="https://huggingface.co/spaces/kapilrk04/footyRAG" target="_blank" rel="noreferrer">
+              View Demo
+            </a>
+          </article>
+          <article class="card">
+            <h3>UpDawg</h3>
+            <p class="meta">Flask • LLMs • Design Patterns</p>
+            <p>
+              Prototype personal assistant aggregating Slack and Outlook data with LLM-based
+              summaries and personalization.
+            </p>
+            <a href="https://github.com/Raghav010/UpDawg" target="_blank" rel="noreferrer">
+              View on GitHub
+            </a>
+          </article>
+          <article class="card">
+            <h3>Genome File Search Browser</h3>
+            <p class="meta">Python • Docker • RabbitMQ</p>
+            <p>
+              Browser for genome search requests powered by message queues, with a Dockerized
+              deployment pipeline.
+            </p>
+            <a href="https://github.com/kapilrk-04/FASTA-Browser" target="_blank" rel="noreferrer">
+              View on GitHub
+            </a>
+          </article>
+          <article class="card">
+            <h3>Vulnerability Scanner &amp; Patch Retriever</h3>
+            <p class="meta">Python • Bash • API Integrations</p>
+            <p>
+              Best-effort vulnerability management CLI with automatic asset scanning and selective
+              patch application.
+            </p>
+            <a href="https://github.com/kapilrk-04/vuln_scanner_patcher" target="_blank" rel="noreferrer">
+              View on GitHub
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <h2>Experience &amp; Education</h2>
+          <p>Academic and industry experience shaping my research interests.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h3>Education</h3>
+            <ul>
+              <li>
+                <strong>M.S. in Computer Science (in progress)</strong><br />
+                IIIT-Hyderabad • Focus on Machine Translation &amp; NLP
+              </li>
+              <li>
+                <strong>B.Tech in CSE with Honors</strong><br />
+                IIIT-Hyderabad • CGPA: 8.15/10
+              </li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Recent Roles</h3>
+            <ul>
+              <li><strong>Data Science Intern</strong> — Athlyte Inc (2024)</li>
+              <li><strong>Researcher</strong> — MT &amp; NLP Lab (2023–Present)</li>
+              <li><strong>Teaching Assistant</strong> — Advanced NLP &amp; Systems</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-heading">
+          <h2>Contact</h2>
+          <p>Interested in collaboration, research, or internships? Let’s connect.</p>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3>Get in touch</h3>
+            <p>Email: <a href="mailto:rkkapil2004@gmail.com">rkkapil2004@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/kapil-rajesh-kavitha">Profile</a></p>
+            <p>GitHub: <a href="https://github.com/kapilrk-04">kapilrk-04</a></p>
+          </div>
+          <div class="availability">
+            <h4>Currently</h4>
+            <ul>
+              <li>Seeking research collaborations in NLP</li>
+              <li>Open to ML engineering internships</li>
+              <li>Available for speaking &amp; mentoring</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Kapil Rajesh Kavitha. Built with curiosity and coffee.</p>
+    </footer>
+  </body>
+</html>
