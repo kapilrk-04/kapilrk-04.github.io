@@ -4,6 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kapil Rajesh Kavitha | Portfolio</title>
+    <meta
+      name="description"
+      content="Kapil Rajesh Kavitha: M.Sc NLP student and graduate researcher at MBZUAI working on multilingual LLM evaluation, fairness, safety and cultural alignment."
+    />
+    <meta name="author" content="Kapil Rajesh Kavitha" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://kapilrk-04.github.io/" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Kapil Rajesh Kavitha | NLP Researcher" />
+    <meta
+      property="og:description"
+      content="M.Sc NLP student at MBZUAI working on multilingual LLM evaluation, fairness, safety and cultural alignment."
+    />
+    <meta property="og:url" content="https://kapilrk-04.github.io/" />
+    <meta property="og:image" content="https://kapilrk-04.github.io/assets/personal_pic.JPG" />
+    <meta name="twitter:card" content="summary" />
+
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,37 +33,44 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">RKK</div>
-        <div class="nav-links">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="#about" aria-label="Back to top">RKK</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
           <a href="#about">About</a>
           <a href="#education">Education</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#skills">Skills</a>
-          <a href="#resume">Resume</a>
           <a href="#contact">Contact</a>
+          <a class="cta" href="#resume">Resume</a>
         </div>
-        <a class="cta" href="#contact">Connect</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="about">
         <div class="hero-text">
-          <p class="eyebrow">First-Year Master's Student @ MBZUAI</p>
+          <p class="eyebrow">Final-Year Master's Student @ MBZUAI</p>
           <h1>Kapil Rajesh Kavitha</h1>
           <p class="lead">
             Graduate NLP researcher focused on cultural alignment and fairness, and
             evaluation of multilingual LLMs. I build applied ML systems with an emphasis on real-world deployment, and I love pursuing projects that match both my research and non-academic interests.
           </p>
           <div class="hero-actions">
-            <a class="primary" href="#resume">Download Resume</a>
+            <a class="primary" href="assets/Kapil_Kavitha_Resume.pdf" target="_blank" rel="noreferrer">View Resume</a>
             <a class="secondary" href="#projects">View Projects</a>
           </div>
           <div class="hero-meta">
-            <div class="hero-location">Phone: +971 542217325</div>
             <ul class="hero-contacts">
               <li>
                 <a href="mailto:rkkapil2004@gmail.com">
@@ -73,7 +99,7 @@
                       stroke-linejoin="round"
                     />
                   </svg>
-                  linkedin.com/in/kapil-rajesh-kavitha
+                  LinkedIn
                 </a>
               </li>
               <li>
@@ -88,14 +114,36 @@
                       stroke-linejoin="round"
                     />
                   </svg>
-                  github.com/kapilrk-04
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://scholar.google.com/citations?hl=en&amp;user=Zf6EF2QAAAAJ" target="_blank" rel="noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M2.5 9 12 3.5 21.5 9 12 14.5 2.5 9Zm4 2.3V16c0 1.7 2.5 3.5 5.5 3.5s5.5-1.8 5.5-3.5v-4.7M21.5 9v6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Google Scholar
                 </a>
               </li>
             </ul>
           </div>
         </div>
         <div class="hero-media">
-          <img src="assets/personal_pic.JPG" alt="Portrait of Kapil Rajesh Kavitha" />
+          <img
+            src="assets/personal_pic.JPG"
+            alt="Portrait of Kapil Rajesh Kavitha"
+            width="738"
+            height="870"
+            decoding="async"
+            fetchpriority="high"
+          />
         </div>
       </section>
 
@@ -108,12 +156,21 @@
           <div class="card">
             <h3>Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI)</h3>
             <p class="meta">M.Sc in Natural Language Processing &ndash; Aug 2025 &ndash; Present</p>
-            <p><strong>CGPA:</strong> 3.75 / 4</p>
+            <p><strong>CGPA:</strong> 3.71 / 4</p>
+            <p class="coursework">
+              <strong>Coursework:</strong> Machine Learning with AI, Introduction to Deep Learning,
+              Natural Language Processing, Probabilistic &amp; Statistical Inference, Fairness &amp; Safety,
+              Agent Systems
+            </p>
           </div>
           <div class="card">
             <h3>International Institute of Information Technology (IIIT Hyderabad)</h3>
             <p class="meta">B.Tech in CSE with Honors &ndash; Nov 2021 &ndash; Jul 2025</p>
             <p><strong>CGPA:</strong> 8.24 / 10</p>
+            <p class="coursework">
+              <strong>Coursework:</strong> Data Structures &amp; Algorithms, Machine Learning,
+              Advanced Natural Language Processing, Software Systems, Software Engineering
+            </p>
           </div>
         </div>
       </section>
@@ -130,8 +187,18 @@
               <p class="meta">Oct 2025 &ndash; Present &ndash; LLMs, vLLM, Evaluation, Bias &amp; Safety</p>
             </div>
             <ul>
-              <li>Benchmarked 20 multilingual LLMs on Indic-Bias for fairness across English and Indian scripts.</li>
-              <li>Analyzed bias magnitude, stereotype rates, and refusal-to-answer behavior.</li>
+              <li>Collaborated on SurakshaEval, a safety benchmark of real-world scenarios covering 10 Indian languages.</li>
+              <li>Identified a ~20% lower refusal rate on regional-language scripts compared to English, motivating deeper analysis of how regional-language prompts affect bias and safety behavior in multilingual LLMs.</li>
+            </ul>
+          </div>
+          <div class="timeline-item">
+            <div>
+              <h3>Applied Science Intern &ndash; Inception42</h3>
+              <p class="meta">May 2026 &ndash; Aug 2026 &ndash; LLMs, Agents, Copilot Studio, Azure DevOps</p>
+            </div>
+            <ul>
+              <li>Developed a Scrum Master Agent in Copilot Studio to automate DevOps workflows using ticket data from the Azure DevOps REST API.</li>
+              <li>Automated wiki documentation from ticket hierarchies, daily ticket updates from stand-up conversations, and sprint-plan ticket generation, saving the team up to 10 hrs/week of manual work.</li>
             </ul>
           </div>
           <div class="timeline-item">
@@ -140,8 +207,8 @@
               <p class="meta">May 2024 &ndash; Jan 2025 &ndash; LLMs, Python, MongoDB, AWS</p>
             </div>
             <ul>
-              <li>Built LLM-powered tweet classification, entity extraction, and structured query generation.</li>
-              <li>Developed YOLO + AWS Textract table extraction pipeline with ~80% accuracy.</li>
+              <li>Built an LLM-based pipeline for tweet classification, entity extraction, and structured query generation, turning unstructured social-media data into queryable formats.</li>
+              <li>Developed an end-to-end YOLO + AWS Textract table extraction system with ~80% accuracy on real-world document images.</li>
             </ul>
           </div>
           <div class="timeline-item">
@@ -171,11 +238,22 @@
           <h2>Projects</h2>
           <p>Selected projects in NLP, LLM systems, and applied research tooling.</p>
         </div>
-        <div class="grid two">
+        <div class="grid projects">
+          <article class="card featured">
+            <h3>Cultural Geo-location in VLMs</h3>
+            <p class="meta">VLMs, Interpretability</p>
+            <p>
+              Tested how Qwen2.5-VL-7B guesses the country of origin for culturally specific images from the
+              CaMMT dataset. Adding local-language captions raised accuracy from 56.1% to 85.9% and cut the
+              model's strong US default bias from 433 to 24 occurrences; attention maps and token probabilities
+              trace where the bias comes from.
+            </p>
+            <a href="https://github.com/kapilrk-04/cultural-geolocation" target="_blank" rel="noreferrer">View on GitHub</a>
+          </article>
           <article class="card">
             <h3>Football-QA</h3>
             <p class="meta">Python, SQLite, LLMs, Tool Calling, Gradio</p>
-            <p>LLM-powered QA agent for football queries over a local SQLite database.</p>
+            <p>LLM-powered QA agent that uses tool calling and multi-step planning to answer football queries over a SQLite database, deployed on Hugging Face Spaces.</p>
             <a href="https://github.com/kapilrk-04/Football-QA" target="_blank" rel="noreferrer">View on GitHub</a>
           </article>
           <article class="card">
@@ -193,7 +271,7 @@
           <article class="card">
             <h3>UpDawg</h3>
             <p class="meta">Software Engineering, Design Patterns, Python, Flask, LLMs</p>
-            <p>Personal assistant prototype aggregating Slack/Outlook data with LLM summaries.</p>
+            <p>Personal assistant prototype aggregating Slack/Outlook data with LLM summaries, built in a team of 5.</p>
             <a href="https://github.com/Raghav010/UpDawg" target="_blank" rel="noreferrer">View on GitHub</a>
           </article>
           <article class="card">
@@ -202,26 +280,50 @@
             <p>Two-step fine-tuning pipeline for answer selection with near-SOTA results.</p>
             <a href="https://github.com/kapilrk-04/AS2" target="_blank" rel="noreferrer">View on GitHub</a>
           </article>
+          <article class="card featured">
+            <h3>Debate Frameworks for Fairness in Indian Contexts</h3>
+            <p class="meta">LLMs, Multi-Agent Debate, Fairness</p>
+            <p>
+              Benchmarked the fairness of 7 global and Indic LLMs across 10 Indian regional identities on
+              INDIC-BIAS, comparing single-turn, self-reflection, and multi-LLM debate with 3 LLM judges.
+              Self-reflection most reliably reduced bias, while debate cut refusals but amplified stereotypes.
+            </p>
+            <a href="https://github.com/kapilrk-04/Debate-Bias" target="_blank" rel="noreferrer">View on GitHub</a>
+          </article>
         </div>
       </section>
 
       <section class="section" id="publications">
         <div class="section-heading">
           <h2>Publications</h2>
-          <p>Selected publications from 2024.</p>
+          <p>
+            Full list on
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Zf6EF2QAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>.
+          </p>
         </div>
         <div class="timeline">
           <div class="timeline-item">
-            <div>
-              <h3>Benchmarks Underestimate the Readiness of Multilingual Dialogue Agents</h3>
-              <p class="meta">Lee, A. H., et al. &ndash; 2024</p>
-            </div>
+            <h3>SurakshaEval: An Indic Safety Benchmark for Multilingual LLMs</h3>
+            <p class="authors">
+              Banerjee, D., <strong>Kavitha, K. R.</strong>, Borah, A., Han, X., Wang, Y., Krishnamurthy, P.,
+              Agarwal, U., Kulkarni, A., Lata, S., Munot, A. S., Sahnan, D., Singh, A., Nakov, P., &amp; Choudhury, M.
+            </p>
+            <p class="meta">Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES) &ndash; 2026</p>
           </div>
           <div class="timeline-item">
-            <div>
-              <h3>Bridging Laughter Across Languages: Generation of Hindi-English Code-Mixed Puns</h3>
-              <p class="meta">Asapu, L., et al. &ndash; 2024</p>
-            </div>
+            <h3>Benchmarks Underestimate the Readiness of Multilingual Dialogue Agents</h3>
+            <p class="authors">
+              Lee, A. H., Semnani, S. J., Castillo-López, G., de Chalendar, G., Choudhury, M., Dua, A.,
+              <strong>Kavitha, K. R.</strong>, et al.
+            </p>
+            <p class="meta">2024</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Bridging Laughter Across Languages: Generation of Hindi-English Code-Mixed Puns</h3>
+            <p class="authors">
+              Asapu, L., Kodali, P., <strong>Kavitha, K. R.</strong>, Dua, A., &amp; Shrivastava, M.
+            </p>
+            <p class="meta">2024</p>
           </div>
         </div>
       </section>
@@ -229,13 +331,18 @@
       <section class="section" id="skills">
         <div class="section-heading">
           <h2>Technical Skills</h2>
-          <p>Tools and coursework that support my research and engineering work.</p>
+          <p>Tools that support my research and engineering work.</p>
         </div>
-        <div class="grid two">
+        <div class="grid three">
           <div class="card">
-            <h3>Programming</h3>
+            <h3>Programming Languages</h3>
             <ul>
               <li>Python, C++, JavaScript, SQL</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>ML / NLP</h3>
+            <ul>
               <li>PyTorch, Transformers, Hugging Face, vLLM, WandB</li>
             </ul>
           </div>
@@ -243,7 +350,6 @@
             <h3>Data &amp; Infrastructure</h3>
             <ul>
               <li>Docker, MongoDB, Pandas, NumPy</li>
-              <li>Advanced NLP, Deep Learning, ML, Probabilistic &amp; Statistical Inference</li>
             </ul>
           </div>
         </div>
@@ -252,15 +358,17 @@
       <section class="section" id="resume">
         <div class="section-heading">
           <h2>Resume</h2>
-          <p>Download a copy of my latest resume.</p>
+          <p>A two-page summary of my education, experience, projects and publications.</p>
         </div>
         <div class="card resume-card">
-          <div class="resume-preview">
-            <embed src="assets/Kapil_Kavitha_Resume.pdf" type="application/pdf" />
+          <div>
+            <h3>Kapil Rajesh Kavitha &ndash; Resume (PDF)</h3>
+            <p class="meta">Updated December 2026</p>
           </div>
-
-          <h3>Resume PDF</h3>
-                    <a class="primary" href="assets/Kapil_Kavitha_Resume.pdf" download>Download Resume</a>
+          <div class="resume-actions">
+            <a class="primary" href="assets/Kapil_Kavitha_Resume.pdf" target="_blank" rel="noreferrer">Open PDF</a>
+            <a class="secondary" href="assets/Kapil_Kavitha_Resume.pdf" download>Download</a>
+          </div>
         </div>
       </section>
 
@@ -333,6 +441,21 @@
                   GitHub: github.com/kapilrk-04
                 </a>
               </li>
+              <li>
+                <a href="https://scholar.google.com/citations?hl=en&amp;user=Zf6EF2QAAAAJ" target="_blank" rel="noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M2.5 9 12 3.5 21.5 9 12 14.5 2.5 9Zm4 2.3V16c0 1.7 2.5 3.5 5.5 3.5s5.5-1.8 5.5-3.5v-4.7M21.5 9v6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Google Scholar
+                </a>
+              </li>
             </ul>
           </div>
           <div class="availability">
@@ -347,7 +470,26 @@
     </main>
 
     <footer class="site-footer">
-      <p>© 2026 Kapil Rajesh Kavitha.</p>
+      <p>&copy; <span id="year">2026</span> Kapil Rajesh Kavitha.</p>
     </footer>
+
+    <script>
+      (function () {
+        var toggle = document.querySelector(".nav-toggle");
+        var links = document.getElementById("nav-links");
+        function setOpen(open) {
+          links.classList.toggle("open", open);
+          toggle.setAttribute("aria-expanded", String(open));
+          toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        }
+        toggle.addEventListener("click", function () {
+          setOpen(!links.classList.contains("open"));
+        });
+        links.addEventListener("click", function (e) {
+          if (e.target.closest("a")) setOpen(false);
+        });
+        document.getElementById("year").textContent = new Date().getFullYear();
+      })();
+    </script>
   </body>
 </html>
