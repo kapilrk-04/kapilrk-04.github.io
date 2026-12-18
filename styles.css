@@ -376,8 +376,27 @@ main {
   gap: 0.75rem;
 }
 
+.timeline-item h3 a {
+  color: var(--text);
+}
+
+.timeline-item h3 a:hover {
+  color: var(--accent-dark);
+}
+
 .authors {
   color: var(--muted);
+}
+
+.venue {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--photo-ring);
+  color: var(--accent-dark);
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .authors strong {
